@@ -18,13 +18,12 @@ Please use the computer code provided after reading the paper and the documentat
 A computer programme with sample input data is provided in the folder MR that can be run 
 as standalone or integrated into own pipelines. Please note the different intput file formats
 required for the different run modi.  \
-\
 
 
 
-usage: MR.py [-h] [-m {geno,pheno}] [-r R] -i [INPUT [INPUT ...]] [-o OUTPUT]\
+usage: MR.py [-h] [-m {geno,pheno}] [-r R] -i [INPUT [INPUT ...]] [-o OUTPUT]
 
-Computes the mutation risk (MR) from preformatted input data\
+Computes the mutation risk (MR) from preformatted input data
 
 optional arguments:
 |   |   |
