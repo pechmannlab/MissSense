@@ -17,7 +17,7 @@ Please use the computer code provided after reading the paper and the documentat
 
 A computer programme with sample input data is provided in the folder MR that can be run 
 as standalone or integrated into own pipelines. Please note the different intput file formats
-required for the different run modi.  \
+required for the different run modi.  
 
 
 
